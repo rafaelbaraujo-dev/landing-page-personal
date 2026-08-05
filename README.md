@@ -2,7 +2,7 @@
 
 Uma *landing page* moderna, leve e totalmente responsiva, desenvolvida para profissionais da área da saúde e fitness apresentarem seus serviços de consultoria online com foco em conversão direta.
 
-🔗 **Acesse o site ao vivo:** [Clique aqui para visualizar a página](https://rafaelbaraujo-dev.github.io/landing-page-personal/)
+🔗 **Acesse o site ao vivo:** [Clique aqui para visualizar a página][https://rafaelbaraujo-dev.github.io/landing-page-personal/](https://rafaelbaraujo-dev.github.io/landing-page-personal/)
 
 ---
 
